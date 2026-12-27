@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- `scripts/cutpoint_false_positives.py`: measures how often the 17-cutpoint "optimal" split is fooled by a gene with no effect, before and after correction.
+- Tests for the Bonferroni correction and the minimum group size.
+
+### Removed
+- `cosmic_census.csv`. COSMIC data must be downloaded from COSMIC under its own licence.
+
 ## [0.1.0] - 2026-05-29
 
 ### Added

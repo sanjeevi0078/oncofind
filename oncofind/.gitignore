@@ -19,3 +19,6 @@ __pycache__/
 oncofind_results/
 benchmark_report.csv
 .oncofind/
+
+# Licensed data: download your own copy from COSMIC
+cosmic_census.csv
